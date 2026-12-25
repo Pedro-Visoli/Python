@@ -1,6 +1,6 @@
-# Math-Python
+# Python
 
-In this repository I will publish my Python Projects to solve math problems.
+In this repository I will publish my codes written in Python.
 The focus is improve knowledge of Python and the logic of coding.
 
 ---
